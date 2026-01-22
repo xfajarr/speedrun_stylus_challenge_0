@@ -1,0 +1,23 @@
+[workspace]
+
+[workspace.networks]
+
+[contract]
+# name = "stylus-hello-world"
+# version = "0.1.9"
+# license = "MIT OR Apache-2.0"
+
+[network]
+default = "local"
+
+[network.local]
+rpc_url = "http://127.0.0.1:8547"
+chain_id = 412346
+
+[network.sepolia]
+rpc_url = "https://sepolia-rollup.arbitrum.io/rpc"
+chain_id = 412345
+
+[build]
+release = true
+target = "wasm32-unknown-unknown"
